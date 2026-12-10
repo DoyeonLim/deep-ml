@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**4** solved · 4 problems · 0 labs · 0 math · 0 intuition
+**5** solved · 5 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -13,6 +13,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Feature Scaling Implementation](https://www.deep-ml.com/problems/16) | easy | 2026-12-09 | [solution](problems/0016-feature-scaling-implementation) |
+| [Implement Gini Impurity Calculation for a Set of Classes](https://www.deep-ml.com/problems/64) | easy | 2026-12-10 | [solution](problems/0064-implement-gini-impurity-calculation-for-a-set-of-classes) |
 | [Single Neuron](https://www.deep-ml.com/problems/24) | easy | 2026-12-09 | [solution](problems/0024-single-neuron) |
 | [Softmax Activation Function Implementation ](https://www.deep-ml.com/problems/23) | easy | 2026-12-10 | [solution](problems/0023-softmax-activation-function-implementation) |
 | [Implement K-Nearest Neighbors](https://www.deep-ml.com/problems/173) | medium | 2026-12-09 | [solution](problems/0173-implement-k-nearest-neighbors) |
