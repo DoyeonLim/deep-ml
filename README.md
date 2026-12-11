@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**8** solved · 6 problems · 0 labs · 2 math · 0 intuition
+**9** solved · 7 problems · 0 labs · 2 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -12,6 +12,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Dot Product Calculator](https://www.deep-ml.com/problems/83) | easy | 2026-12-11 | [solution](problems/0083-dot-product-calculator) |
 | [Feature Scaling Implementation](https://www.deep-ml.com/problems/16) | easy | 2026-12-09 | [solution](problems/0016-feature-scaling-implementation) |
 | [Implement Gini Impurity Calculation for a Set of Classes](https://www.deep-ml.com/problems/64) | easy | 2026-12-10 | [solution](problems/0064-implement-gini-impurity-calculation-for-a-set-of-classes) |
 | [Single Neuron](https://www.deep-ml.com/problems/24) | easy | 2026-12-09 | [solution](problems/0024-single-neuron) |
